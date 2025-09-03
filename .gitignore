@@ -1,0 +1,15 @@
+# IntelliJ / JetBrains
+.idea/
+*.iml
+
+# Build outputs
+out/
+target/
+build/
+
+# Java
+*.class
+
+# OS junk
+.DS_Store
+Thumbs.db
